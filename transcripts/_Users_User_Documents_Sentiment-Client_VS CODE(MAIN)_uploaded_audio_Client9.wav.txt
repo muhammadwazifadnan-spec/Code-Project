@@ -1,0 +1,12 @@
+Client: Hello, I called yesterday. I waited for a very long time without any outcome, and no one attended to me.
+Client: It is unacceptable; it is continuous.
+Client: Otherwise, I will withdraw my investment.
+CS: I am very sorry for the long wait you experienced yesterday.
+CS: We had an unusually high call volume, and I understand how frustrating that must have been.
+Client: Sorry, it was so frustrating. I wasted so much time waiting.
+Client: But no one attended to me after I waited. I am very upset.
+CS: I completely understand your frustration. I will make sure your concerns are addressed immediately.
+CS: Could you please share what issue you were calling about yesterday so I can assist you now?
+Client: It is my redemption status.
+Client: But the market dropped yesterday, and I need to confirm if my request went through.
+CS: Thank you for letting me know. I will check your redemption status right now and confirm the details for you.

@@ -1,0 +1,29 @@
+Client: Hello.
+Client: I have been trying to upload documents for client onboarding.
+Client: The system keeps rejecting them.
+Client: Can you check what is wrong?
+CS: I am sorry to hear that.
+CS: Could you tell me what type of documents you are trying to upload?
+Client: Here it says the standard ID and address proof documents.
+Client: I have checked the format and size.
+Client: They should be correct.
+CS: Thank you for confirming.
+CS: Let me check the system logs and your account settings.
+CS: Please hold for a moment.
+CS: Okay.
+CS: I have checked.
+CS: It looks like the system is rejecting the files because the resolution is too low.
+CS: The minimum requirement is 300 DPI.
+Client: I did not realize that.
+Client: The files I uploaded were scanned at lower resolutions.
+Client:
+Client:
+CS: No problem.
+CS: If you can rescan the documents at a higher resolution or take a clear photo, the upload should go through.
+CS: Would you like me to email you the full document requirements?
+Client: Please send me the details.
+Client: I will fix the files and try again.
+CS: I will email the requirements right away.
+CS: If you still face issues after submitting, let us know, and we will assist further.
+Client:
+Client: Thank you for your help.

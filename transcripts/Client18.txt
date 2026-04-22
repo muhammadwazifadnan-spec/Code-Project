@@ -1,0 +1,15 @@
+Client: Hello, are you there? Can you hear me?
+CS: Yes, I'm here.
+Client: My name is Naja. I have encountered a problem logging in multiple times; the OTP has not arrived. I have been waiting for almost 50 minutes. Please investigate the issue.
+CS: Please hold on. I apologize for the inconvenience. Please confirm the phone number registered for the OTP.
+Client: My number is correct. It is the same as when I registered. Why is it not coming through?
+CS: Let me check first. I will check the SMS gateway status and your account. Please hold for a moment.
+CS: I have checked. It appears there is a delay from the Telco in sending the OTP. We are currently following up with them.
+Client: This delay is very frustrating. I need to log in now and cannot wait for hours.
+CS: Ma'am, I completely understand your frustrations. While waiting for the Telco to resolve this, I can help reset your password and send the OTP via email. Would you like me to proceed?
+Client: Yes, please do it now as I urgently need access to my portfolio.
+CS: I will send the OTP to your email within two minutes. Please check your inbox and try logging in again.
+Client: I will wait, and please ensure that this issue does not happen again in the future.
+CS: Thank you, ma'am, for your patience. We will monitor the situation and update you once the Telco resolves the issue.
+Client: Goodbye.
+CS:

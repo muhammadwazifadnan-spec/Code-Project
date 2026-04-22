@@ -1,0 +1,11 @@
+Client: Hello, komisen yang saya kira tidak sama dengan yang saya jangkakan. Bolehkah anda semak pengiraan?
+CS: Baik, terima kasih kerana memaklumkan kami. Bolehkah saya tahu butiran transaksi, iaitu pelanggan dan jumlah yang terlibat?
+Client: Pelanggan saya membuat pelaburan sebanyak 20,000 pada minggu lepas. Berdasarkan kadar, saya sepatutnya menerima lebih tinggi.
+CS: Baiklah, saya akan semak pengiraan dalam sistem. Sila tunggu sebentar.
+CS: Baik, saya sudah semak. Pengiraan mengikut struktur komisen berperingkat. Nampaknya, pelaburan tersebut jatuh dalam peringkat yang lebih rendah kerana jenis dana yang dipilih oleh pelanggan.
+Client: Tetapi ketika saya mengira, saya menggunakan kadar yang biasa. Mengapa berbeza?
+CS: Saya memahami kekeliruan anda. Kadar berbeza mengikut kategori dana. Saya boleh menghantar pecahan lengkap melalui e-mel agar anda dapat melihat butirannya. Adakah anda ingin saya berbuat demikian?
+Client: Ya, sila. Sila hantar sekarang. Saya ingin memastikan semuanya betul.
+CS: Baiklah, saya akan menghantar pecahan tersebut melalui e-mel dalam masa 5 minit. Jika terdapat isu kemudian, saya boleh mengaturkan panggilan dengan pasukan pematuhan untuk penjelasan.
+Client: Oh, baik, terima kasih. Tetapi tolong pastikan semuanya telus.
+CS: Jangan risau. Kami akan pastikan semuanya jelas dan akan memaklumkan anda jika ada sebarang perkembangan.

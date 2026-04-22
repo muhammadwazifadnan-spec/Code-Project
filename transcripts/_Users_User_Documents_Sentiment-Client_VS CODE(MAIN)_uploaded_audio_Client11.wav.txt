@@ -1,0 +1,18 @@
+Client: Hi. I made a transfer yesterday, but the status is still pending.
+Client: Normally it's fast. Why is it taking so long? The market is dropping right now.
+CS: Sorry for the delay. Could I confirm your transaction details, and when exactly did you submit it?
+Client: Yesterday morning, approximately 10 AM.
+Client: Usually it gets approved immediately, right?
+CS: Correct. Let me quickly check the status in the system.
+CS: Please hold for a moment.
+CS: Okay, I have checked it. It looks like there was a high volume of transactions yesterday.
+CS: So, processing is taking a bit longer. The system is queuing all requests.
+Client: But the market is dropping significantly now. If it stays pending for too long, I will lose my money.
+CS: I understand your concern. To avoid further delay, I can escalate your request so it gets processed faster.
+CS: Would you like me to do that?
+Client: Yes, please escalate it.
+Client: I don't want to wait until tomorrow.
+CS: All right, I have escalated it. You will receive a confirmation email within 30 minutes.
+CS: I will monitor it until it is complete.
+Client: All right, thank you. Please ensure it settles quickly.
+CS: Don't worry, I will follow up and update you if there are any issues.

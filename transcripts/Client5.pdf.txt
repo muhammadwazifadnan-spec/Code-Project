@@ -1,0 +1,1 @@
+Client: The fingerprint login feature does not work as expected. Even though I have enabled biometric authentication, the app frequently rejects my fingerprint and forces me to enter my password. This defeats the purpose of having biometric login and makes the experience frustrating.

@@ -1,0 +1,10 @@
+CS: Okay, test test. It is working.
+Client: Hello, I have been trying to log in to my eSpring for almost two hours. It keeps showing an error message. This is unacceptable. I need to check my portfolio urgently.
+CS: I am really sorry for the inconvenience. Could you please share the exact error message you are seeing?
+Client: It says invalid credentials, but I am sure my password is correct. I have reset it twice already, and it still does not work.
+CS: Thank you for confirming. Let me check your account status. Please hold for a moment.
+CS: I checked your account, and it seems there is a temporary system update affecting some users. We are working to resolve this as quickly as possible.
+Client: What am I supposed to do now? I need to access my portfolio today.
+CS: I completely understand your frustration. While the update is in progress, I can email you your latest portfolio summary and assist with any urgent transactions manually.
+Client: Understood. Please send me the details now, but this really needs to be fixed soon.
+CS: Absolutely. I will send the summary immediately and keep you updated once the system is back online.

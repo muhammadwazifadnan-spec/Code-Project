@@ -1,0 +1,15 @@
+Client: Hai, saya telah membuat pembayaran F tadi pagi. Namun, statusnya masih belum dikemas kini dalam sistem. Bilakah pembayaran tersebut akan dikreditkan? Saya risau.
+CS: Hai, terima kasih kerana menghubungi kami. Boleh saya tahu berapa jumlah pembayaran dan pukul berapa anda membuatnya?
+Client: Lima ribu, sekitar pukul 9 pagi tadi. Selalunya proses ini cepat, bukan?
+CS: Ya betul. Biasanya, status pembayaran F dikemas kini dalam tempoh satu hingga dua jam.
+CS: Saya akan menyemak dahulu status transaksi anda. Sila tunggu sebentar.
+CS: Baik, maaf kerana membuat anda menunggu. Saya telah menyemak, pembayaran telah berjaya di pihak bank tetapi sistem kami masih menunggu pengesahan daripada gerbang pembayaran F.
+CS: Terdapat sedikit kelewatan hari ini.
+Client: Kelewatan sebegini amat membimbangkan saya. Keadaan pasaran sedang tidak stabil sekarang.
+CS: Saya faham kerisauan anda. Jangan risau, dana akan dikreditkan sebaik sahaja gerbang pembayaran mengesahkan.
+CS: Sementara itu, saya boleh menghantar e-mel bukti status pembayaran sebagai jaminan. Adakah anda mahukannya?
+Client: Ya, sila hantar sekarang. Saya mahu pengesahan bertulis.
+CS: Baiklah, saya akan menghantar e-mel bukti tersebut dalam masa 5 minit. Saya juga akan memantau sehingga status dikemas kini dalam sistem.
+CS: Anda akan menerima pemberitahuan apabila proses ini lengkap.
+Client: Baik, terima kasih. Sila pastikan ia diproses dengan pantas.
+CS: Sudah tentu, kami akan membuat susulan dan mengemas kini status dalam masa terdekat. Terima kasih.

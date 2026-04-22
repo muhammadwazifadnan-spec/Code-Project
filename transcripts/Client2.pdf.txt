@@ -1,0 +1,1 @@
+Client: Whenever I open the app and go to the portfolio page, it takes a very long time to load. Sometimes the screen turns completely white with no data shown. I have to force close the app and reopen it several times before I can see my investment details. This makes the app unreliable, especially when I need quick access to my information.

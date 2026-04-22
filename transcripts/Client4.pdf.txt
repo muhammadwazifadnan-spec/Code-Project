@@ -1,0 +1,1 @@
+Client: While switching funds using the app, I was suddenly logged out due to a session timeout. When I logged back in, there was no confirmation message or transaction history shown. I am concerned that my transaction may have failed or been duplicated, and there is no clear guidance in the app on what to do next.

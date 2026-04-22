@@ -1,0 +1,9 @@
+Client: Hello, I noticed my fund value dropped slightly today. Is this normal?
+CS: Hello, I understand your concerns. Market fluctuations can affect fund value from time to time. Would you like me to share the latest performance report?
+Client: Yes, please. I just want to make sure my investment is still on track.
+CS: Certainly, I will email the report right away and explain the trend if needed.
+CS: I have sent the report. The drop is due to short-term market volatility, but your profile remains diversified.
+Client: Okay, so I do not need to make any changes right now.
+CS: It is not necessary. If your goal is long-term, these fluctuations are normal, but if you like, I can arrange a call with a financial advisor for further review. Would you like me to?
+Client: That will be great. Please schedule it.
+CS: Alright. It is done. You will receive a confirmation email shortly.

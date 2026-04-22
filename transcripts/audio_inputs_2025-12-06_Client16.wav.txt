@@ -1,0 +1,14 @@
+Client: Hai, saya telah membuat pembayaran FP pagi tadi, tetapi dalam sistem masih belum dikemaskini. Bilakah pembayaran ini akan masuk? Saya risau.
+CS: Hai, terima kasih kerana menghubungi kami. Boleh saya tahu berapakah jumlah dan pukul berapa anda membuat pembayaran?
+Client: 5000, sekitar pukul 9 tadi. Ia biasanya cepat, bukan?
+CS: Ya, betul. Biasanya PFA akan terpapar dalam satu ke dua jam.
+CS: Saya akan semak dahulu status transaksi anda. Mohon tunggu sebentar.
+CS: Baik, mohon maaf atas penantian. Saya telah semak, pembayaran telah berjaya di pihak bank tetapi sistem kami masih menunggu pengesahan dari PFA gateway.
+CS: Terdapat sedikit kelewatan hari ini.
+Client: Kelewatan sebegini membuat saya risau. Pasaran sedang tidak menentu sekarang.
+CS: Saya faham kebimbangan anda. Jangan risau, dana akan masuk sebaik sahaja gateway mengesahkan. Sementara itu, saya boleh menghantar e-mel bukti status pembayaran untuk jaminan. Adakah anda inginkan itu?
+Client: Ya, sila. Hantar sekarang. Saya ingin mendapatkan pengesahan hitam putih.
+CS: Baiklah, saya akan menghantar e-mel bukti dalam tempoh 5 minit. Saya juga akan memantau sehingga status dikemaskini dalam sistem.
+CS: Anda akan menerima notifikasi apabila ia selesai.
+Client: Baik, terima kasih. Mohon pastikan ia sentiasa cepat.
+CS: Pasti, kami akan membuat susulan dan mengemas kini dalam masa terdekat. Terima kasih.

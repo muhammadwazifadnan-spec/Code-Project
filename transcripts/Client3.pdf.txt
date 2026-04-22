@@ -1,0 +1,1 @@
+Client: I submitted a fund purchase transaction yesterday evening. Until now, the transaction status is still marked as pending, and there is no notification or explanation in the app. I am worried because the money has already been deducted from my bank account, but I cannot confirm whether the transaction was successful or not.

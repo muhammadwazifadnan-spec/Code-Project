@@ -1,0 +1,27 @@
+Client: Hi, I made an online banking payment this morning, but its status has not been updated in the system.
+Client: When will it be reflected?
+Client: I am really worried.
+CS: Thanks for reaching out.
+CS: Could you tell me the amount and what time you made the payment?
+Client: Approximately 50,000, around 6 AM today.
+Client: Normally, it is fast, isn't it?
+CS: Correct.
+CS: Usually, FPX payments are reflected within one to two hours.
+CS: Let me check your transaction status first.
+CS: Please hold for a moment.
+CS: Alright, I have checked; the payment was successful on the bank's side, but our system is still awaiting confirmation from the FPX gateway.
+CS: There is a slight delay today.
+Client: This kind of delay makes me anxious.
+Client: This indicates that the market is very volatile right now.
+CS: I fully understand your concern.
+CS: Please do not worry; the funds will be credited as soon as the gateway confirms.
+CS: In the meantime, I can email you proof of the payment status for reassurance.
+CS: Would you like that?
+Client: Yes, please.
+Client: Please send it now.
+Client: I want to have a black and white confirmation.
+CS: Alright, I will email the proof within 5 minutes and also monitor the status updates in our systems.
+CS: You will receive the notification once it is completed.
+Client: Understood, thank you.
+Client: Please make sure it settles quickly.
+CS: Certainly, I will follow up.

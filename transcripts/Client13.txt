@@ -1,0 +1,11 @@
+Client: Hello, saya membuat pertukaran dana semalam, tetapi statusnya masih tertunda. Biasanya prosesnya cepat, mengapa kali ini sangat lambat? Pasaran sedang menurun.
+CS: Hello. Mohon maaf atas kelewatan ini. Boleh saya sahkan butiran transaksi anda, bilakah anda menghantar permohonan tersebut dengan tepat?
+Client: Semalam pagi, sekitar jam 10. Biasanya terus diluluskan, bukan?
+CS: Betul, prosesnya memang biasanya cepat. Saya akan menyemak status dalam sistem terlebih dahulu. Mohon tunggu sebentar.
+CS: Baik, saya sudah menyemak. Nampaknya semalam terdapat jumlah transaksi yang tinggi, oleh itu pemprosesan mengambil sedikit masa. Sistem sedang menyenaraikan semua permintaan secara berurutan.
+Client: Tetapi pasaran sekarang sedang menurun dengan ketara. Jika tertunda terlalu lama, saya akan mengalami kerugian.
+CS: Saya memahami kebimbangan anda. Untuk mengelakkan kelewatan selanjutnya, saya boleh meningkatkan keutamaan permintaan anda supaya dapat diproses dengan lebih cepat. Adakah anda ingin saya berbuat demikian?
+Client: Ya, tolong. Mohon dipercepatkan. Saya tidak mahu menunggu sehingga esok.
+CS: Baik. Saya sudah meningkatkan keutamaan permintaan anda. Anda akan menerima e-mel pengesahan dalam masa 30 minit. Saya akan memantau sehingga selesai.
+Client: Baik, terima kasih. Mohon pastikan ia diselesaikan dengan cepat.
+CS: Baik, jangan bimbang. Saya akan menindaklanjuti dan memberi maklumat terkini kepada anda jika terdapat sebarang isu. Terima kasih.

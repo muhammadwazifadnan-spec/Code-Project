@@ -1,0 +1,23 @@
+CLIENT RESULT
+Field
+Value
+Date / Time
+04 Jan 2026
+10:01 AM
+File Name
+Client8.wav
+Sentiment
+Complaint
+Score (%)
+88
+Tone
+Frustrated
+Scenario ID
+1
+Scenario Title
+Login / Account Access Issue
+Explanation
+The client is unable to log in and expresses clear frustration and urgency regarding the issue. They demand a quick resolution to
+access their account.
+Transcript
+Open transcript

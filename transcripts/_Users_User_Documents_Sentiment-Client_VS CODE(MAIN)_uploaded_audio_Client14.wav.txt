@@ -1,0 +1,11 @@
+Client: Hello. Saya telah mencuba banyak kali, tetapi OTP tidak sampai. Saya telah menunggu hampir 15 minit. Boleh tolong semak apa masalahnya?
+CS: Hello. Maaf atas kesulitan ini. Boleh saya tahu nombor telefon yang anda daftarkan untuk OTP?
+Client: Nombor saya betul. Sama seperti yang saya daftarkan sebelum ini. Mengapa ia tidak sampai?
+CS: Baiklah, terima kasih atas pengesahan. Saya akan menyemak status SMS gateway dan akaun anda. Sila tunggu sebentar.
+CS: Baiklah, saya telah menyemak. Nampaknya terdapat kelewatan dari Telco untuk menghantar OTP. Kami sedang membuat susulan dengan mereka sekarang.
+Client: Kelewatan sebegini memang menyukarkan. Saya perlu log masuk sekarang, bukan untuk menunggu berjam-jam.
+CS: Saya memahami kekecewaan anda sepenuhnya. Sementara menunggu Telco menyelesaikannya, saya boleh membantu untuk menetapkan semula kata laluan dan menghantar OTP melalui e-mel. Adakah anda ingin saya meneruskannya?
+Client: Ya, sila. Sila lakukan sekarang. Saya perlu mengakses portfolio saya segera.
+CS: Baiklah, saya akan menghantar OTP melalui e-mel dalam masa dua minit. Sila semak peti masuk anda dan cuba log masuk semula.
+Client: Baiklah, saya akan tunggu. Tolong pastikan masalah ini tidak berulang lagi.
+CS: Terima kasih atas kesabaran anda. Kami akan memantau dan memaklumkan apabila Telco telah menyelesaikan isu ini.

@@ -1,0 +1,16 @@
+Client: Hello, I switched my fund yesterday.
+Client: But it's pending. It's like I cannot check.
+Client: The market has dropped.
+CS: Okay sir. I understand your concern.
+CS: Fund switches usually process quickly, but sometimes there are delays due to market cut-off times or system updates.
+CS: Let me check the status for you.
+Client: It needs to be processed quickly.
+Client: I'm worried the market will drop.
+Client: What if this investment encounters an issue?
+CS: I've checked your request, and it's currently pending because it was submitted after the market cut-off yesterday.
+CS: It should be completed by today. I will monitor it and update you once it's done.
+Client: Please ensure it is expedited quickly, and check on its completion.
+Client: Because I really cannot wait any longer.
+Client: Otherwise, I will withdraw.
+CS: I completely understand.
+CS: I will make sure this is processed as soon as possible and keep you informed.

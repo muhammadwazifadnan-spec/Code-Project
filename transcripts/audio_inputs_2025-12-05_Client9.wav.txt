@@ -1,0 +1,6 @@
+Client: Hello, I called yesterday to inquire about the situation. However, no one attended to me. This is unacceptable; it has been continuous. If there is no progress, why should I proceed? My investment has been negatively affected.
+CS: I am very sorry for the long wait you experienced yesterday. We had an unusually high call volume, and I understand how frustrating that must have been.
+Client: It was very frustrating. I wasted a lot of time on this matter. However, no one attended to me. I am extremely dissatisfied.
+CS: I completely understand your frustration. I will make sure your concerns are addressed immediately. Could you please share what issue you were calling about yesterday so I can assist you now?
+Client: My Hawaii redemption status. However, the market dropped yesterday, and I need to confirm if my request was processed.
+CS: Thank you for letting me know. I will check your redemption status right now and confirm the details for you.

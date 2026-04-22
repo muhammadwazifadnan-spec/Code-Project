@@ -1,0 +1,9 @@
+Client: Hello, saya semak akaun di My E-Skrin. Nilai dana saya didapati menurun. Adakah ini normal?
+CS: Saya faham kebimbangan anda. Turun naik pasaran boleh mempengaruhi nilai dana. Adakah anda ingin saya kongsikan laporan prestasi terkini?
+Client: Ya, sila. Saya hanya ingin memastikan pelaburan saya selamat.
+CS: Tentu sekali. Saya akan e-melkan laporan dan terangkan aliran tersebut jika perlu.
+CS: Saya telah menghantar laporan. Penurunan ini disebabkan oleh ketidakstabilan pasaran jangka pendek. Namun, portfolio anda masih terpelbagai.
+Client: Jadi, adakah saya perlu risau? Perlukah saya membuat perubahan?
+CS: Tidak semestinya. Jika pelaburan anda adalah untuk jangka panjang, turun naik seperti ini adalah normal. Namun, jika anda mahu, saya boleh aturkan panggilan dengan penasihat kewangan.
+Client: Itu sangat baik. Saya ingin memastikan saya berada di landasan yang betul.
+CS: Baik, saya akan jadualkan untuk anda. E-mel pengesahan akan dihantar sebentar lagi.

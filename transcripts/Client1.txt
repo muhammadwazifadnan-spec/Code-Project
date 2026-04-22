@@ -1,0 +1,22 @@
+Client: Hello, I've been trying to log in to my e-spring for almost two hours.
+Client: It keeps showing an error message.
+Client: This is unacceptable.
+Client: I need to check my portfolio urgently.
+CS: I'm really sorry for the inconvenience.
+CS: Could you please share the exact error message you are seeing?
+Client: It says invalid credentials but I'm sure my password is correct.
+Client: I've reset it twice already and it still doesn't work.
+CS: Thank you for confirming.
+CS: Let me check your account status.
+CS: Please hold for a moment.
+CS: I checked your account and it seems there's a temporary system update affecting some users.
+CS: We are working to resolve this as quickly as possible.
+Client: So what?
+Client: Am I supposed to do now?
+Client: I need to access my portfolio today.
+CS: I completely understand your frustration.
+CS: While the update is in progress, I can email you your latest portfolio summary and assist with any urgent transactions manually.
+Client: Fine.
+Client: Just send me the details now, but this really needs to be fixed soon.
+CS: Absolutely.
+CS: I'll send the summary immediately and keep you updated once the system is back online.

@@ -1,0 +1,1 @@
+Client: The app's performance has been deteriorating recently. When I launch the app, it experiences prolonged loading times, and I am occasionally unable to interact with any elements. I have already tried reinstalling the app, but the problem persists. This significantly affects my user experience.

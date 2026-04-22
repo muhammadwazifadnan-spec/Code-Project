@@ -1,0 +1,12 @@
+Client: Hi. I've been trying to log in since this morning.
+Client: It keeps saying invalid. I don't know how to resolve this.
+CS: I'm really sorry to hear that you're having trouble logging in. Could you please confirm your username for me? I will check the system right away.
+Client: Okay. My username is Jack123.
+Client: I must have made a mistake trying to log in this morning, but it's still not working. Why is this so complicated?
+CS: Thank you for sharing that. I'll verify your account details now. It seems there might be a lock due to multiple failed attempts. I'll help you reset your password and make sure you can log in.
+Client: Oh no, you haven't finished explaining.
+Client: Can you settle this quickly?
+Client: I need to check my fund performance urgently.
+CS: I completely understand the urgency. I will prioritize this and stay on the line until you can access your account successfully.
+Client: Okay.
+Client: Understood.

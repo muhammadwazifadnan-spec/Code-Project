@@ -1,0 +1,16 @@
+Client: Hai, saya telah membuat pembayaran FFP pagi tadi, tetapi dalam sistem ia masih belum dikemaskini. Bilakah ia akan dikreditkan? Saya risau.
+CS: Hai, terima kasih kerana menghubungi kami. Bolehkah saya tahu jumlah dan pukul berapakah anda membuat pembayaran?
+Client: 5,000. Sekitar pukul 9:00 pagi tadi. Biasanya ia cepat, bukan?
+CS: Ya, betul. Biasanya pembayaran PF akan dikemaskini dalam tempoh satu hingga dua jam.
+CS: Saya akan menyemak terlebih dahulu status transaksi anda. Sila tunggu sebentar.
+CS: Baik, maaf kerana membuat anda menunggu. Saya telah menyemak, pembayaran telah berjaya di pihak bank tetapi sistem kami masih menunggu pengesahan daripada gerbang PFF.
+CS: Terdapat sedikit kelewatan hari ini.
+Client: Kelewatan sebegini membuat saya risau, pasaran sedang tidak menentu sekarang.
+CS: Saya faham kebimbangan anda. Jangan bimbang, dana akan dikreditkan sebaik sahaja disahkan.
+CS: Sementara itu, saya boleh menghantar e-mel bukti status pembayaran untuk kepastian. Adakah anda mahu demikian?
+Client: Ya, sila hantar sekarang. Saya mahukan pengesahan bertulis.
+CS: Baiklah, saya akan menghantar e-mel bukti dalam masa 5 minit. Saya akan juga memantau sehingga status dikemaskini dalam sistem.
+CS: Anda akan menerima notifikasi apabila ia selesai.
+Client: Baik, terima kasih. Sila pastikan ia sentiasa pantas.
+CS: Baik, kami akan membuat susulan dan mengemaskini dalam masa terdekat.
+CS: Terima kasih.

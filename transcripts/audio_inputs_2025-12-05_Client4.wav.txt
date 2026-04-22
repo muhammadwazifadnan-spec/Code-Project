@@ -1,0 +1,8 @@
+Client: Hello.
+Client: I am happy today. I was able to use my shipping app to switch my phone, and the process is now complete.
+Client: And thank you for your smooth service.
+CS: Okay, thank you so much for sharing that. We're glad to hear everything went smoothly. Is there anything else I can assist you with today?
+Client: Oh, nothing else, thank you.
+CS: We truly appreciate your feedback. It motivates us to keep improving. If you need any help in future, feel free to reach out anytime.
+Client: Understood, thank you. That's excellent.
+CS: Okay, thank you for choosing us.

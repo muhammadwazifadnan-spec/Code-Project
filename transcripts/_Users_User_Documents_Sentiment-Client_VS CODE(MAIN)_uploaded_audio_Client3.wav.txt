@@ -1,0 +1,9 @@
+Client: Hello, saya memeriksa akaun di MyASPN. Nampaknya nilai dana telah menurun. Adakah ini normal?
+CS: Saya faham kebimbangan anda. Fluktuasi pasaran boleh mempengaruhi nilai dana. Adakah anda ingin saya kongsikan laporan prestasi terkini?
+Client: Ya, sila. Saya hanya ingin memastikan pelaburan saya selamat.
+CS: Sudah tentu. Saya akan mengirimkan laporan melalui e-mel dan menjelaskan trend sekiranya perlu.
+CS: Saya telah menghantar laporan. Penurunan ini disebabkan oleh ketidaktentuan pasaran jangka pendek. Namun, portfolio anda masih terpelbagai.
+Client: Jadi, adakah saya perlu risau? Adakah perubahan perlu dibuat?
+CS: Tidak semestinya. Sekiranya matlamat pelaburan anda adalah jangka panjang, fluktuasi seperti ini adalah normal. Namun, sekiranya anda berhasrat, saya boleh mengatur panggilan dengan penasihat kewangan.
+Client: Baiklah. Saya ingin memastikan saya berada di landasan yang betul.
+CS: Baiklah, saya akan menjadualkannya untuk anda. E-mel pengesahan akan dihantar sebentar lagi.
